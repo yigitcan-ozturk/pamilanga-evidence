@@ -28,3 +28,8 @@ PAMILANGA EVIDENCE is developed independently from the frozen PAMIR v0.1, PAMIR-
 Deliver a working demonstrator, reproducible validation, Evidence Pack, and product surface. Capability claims are limited to implemented and validated behavior.
 
 No license is granted at this stage.
+
+
+## Contact and evaluation
+
+For technical collaboration or commercial evaluation, contact **info@pamilanga.com** or visit [PAMILANGA LIMITED](https://www.pamilanga.com). Please do not send confidential data before agreeing on an appropriate handling process.
